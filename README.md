@@ -19,11 +19,11 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 **Education:** B.Sc. in **Modern Management and Information Technology (MMIT)**, College of Arts, Media and Technology (CAMT), Chiang Mai University *(2024 – Present)*
-- 💻 **Experience:** **IT Support Assistant & Internal Web Developer** at CAMT, Chiang Mai University *(Jun 2025 – Present)* — developed an internal Intellectual Property Management Web Application (`PHP` / `SQL`) to replace manual spreadsheets and support campus IT operations
-- 🏆 **Hackathon Recognition:** **Honorable Mention Award** at **CMU Zero-Waste Hackathon 2026** — engineered the full 3D web game, backend, and Gemini AI verification stack solo in a 2-day sprint
-- 📜 **Certification:** **AWS Generative AI Foundation Program** *(incl. PartyRock Challenge)* — Certificate of Achievement, ERT *(Jun 2026)*
-- 🎯 **Goal:** Seeking a **Software Development / 10-Month WIL Internship** to build maintainable production features end-to-end and grow from Developer toward Technical Project Management
+-  **Education:** B.Sc. in **Modern Management and Information Technology (MMIT)**, College of Arts, Media and Technology (CAMT), Chiang Mai University *(2024 – Present)*
+-  **Experience:** **IT Support Assistant & Internal Web Developer** at CAMT, Chiang Mai University *(Jun 2025 – Present)* — developed an internal Intellectual Property Management Web Application (`PHP` / `SQL`) to replace manual spreadsheets and support campus IT operations
+-  **Hackathon Recognition:** **Honorable Mention Award** at **CMU Zero-Waste Hackathon 2026** — engineered the full 3D web game, backend, and Gemini AI verification stack solo in a 2-day sprint
+-  **Certification:** **AWS Generative AI Foundation Program** *(incl. PartyRock Challenge)* — Certificate of Achievement, ERT *(Jun 2026)*
+-  **Goal:** Seeking a **Software Development / 10-Month WIL Internship** to build maintainable production features end-to-end and grow from Developer toward Technical Project Management
 
 ---
 
