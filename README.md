@@ -20,7 +20,7 @@ I build and test software prototypes, with hands-on experience in checkout workf
 
 | Project | What I worked on |
 | --- | --- |
-| **KinRaiDee** | พัฒนาต้นแบบแอปสร้างห้องและโหวตเมนูกับเพื่อน โดยมีการทดสอบขั้นตอนเข้าห้องและโหวตผ่านเว็บ |
+| **[KinRaiDee](https://github.com/thatthep123/thatthep123/blob/main/KinRaiDee.md)** | พัฒนาต้นแบบแอปสร้างห้องและโหวตเมนูกับเพื่อน โดยมีการทดสอบขั้นตอนเข้าห้องและโหวตผ่านเว็บ |
 | **Waste to World** | ช่วยทีมกำหนดขอบเขตต้นแบบเกมคัดแยกขยะให้ทัน CMU Zero-Waste Hackathon และลงมือในขั้นนำต้นแบบขึ้นเว็บทดสอบ |
 | **Wong Lao** | พัฒนาต้นแบบเกมปาร์ตี้ วางโหมดเล่นเครื่องเดียวและหลายเครื่อง และเลือกแนวทางล็อกอินรุ่นแรกโดยคำนึงถึงต้นทุน |
 
