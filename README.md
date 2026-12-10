@@ -27,12 +27,12 @@
 
 ---
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center"><a href="https://github.com/thatthep123/waste-to-world">🌍 Waste to World</a></h3>
+      <h3 align="center"><a href="https://github.com/thatthep123/waste-to-world"> Waste to World</a></h3>
       <p align="center">
         <a href="https://github.com/thatthep123/waste-to-world">
           <img src="https://raw.githubusercontent.com/thatthep123/waste-to-world/main/docs/screenshots/world-island.png" height="220" alt="Waste to World 3D Island Screenshot" />
@@ -46,7 +46,7 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center"><a href="https://github.com/thatthep123/asset-management-system">📦 Asset Management System</a></h3>
+      <h3 align="center"><a href="https://github.com/thatthep123/asset-management-system"> Asset Management System</a></h3>
       <p align="center">
         <a href="https://github.com/thatthep123/asset-management-system">
           <img src="https://raw.githubusercontent.com/thatthep123/asset-management-system/main/docs/screenshots/asset-catalog.png" height="220" alt="Asset Management System Catalog Screenshot" />
@@ -62,7 +62,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center"><a href="https://github.com/thatthep123/KinRaiDee">🍜 KinRaiDee</a></h3>
+      <h3 align="center"><a href="https://github.com/thatthep123/KinRaiDee"> KinRaiDee</a></h3>
       <p align="center">
         <a href="https://github.com/thatthep123/KinRaiDee">
           <img src="https://raw.githubusercontent.com/thatthep123/KinRaiDee/main/docs/screenshots/01-home-lobby.png" height="220" alt="KinRaiDee Home Lobby Screenshot" />
@@ -76,7 +76,7 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center"><a href="https://github.com/thatthep123/WongLao">🃏 WongLao</a></h3>
+      <h3 align="center"><a href="https://github.com/thatthep123/WongLao"> WongLao</a></h3>
       <p align="center">
         <a href="https://github.com/thatthep123/WongLao">
           <img src="https://raw.githubusercontent.com/thatthep123/WongLao/main/docs/screenshots/01-home.jpg" height="220" alt="WongLao Home Screen Screenshot" />
@@ -94,7 +94,7 @@
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 ### Frontend & Mobile
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
@@ -125,7 +125,7 @@
 
 ---
 
-## 📫 Connect & Contact
+##  Connect & Contact
 
 <div align="center">
 
