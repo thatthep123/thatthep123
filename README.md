@@ -6,6 +6,10 @@
 
 I build and test software prototypes, with hands-on experience in checkout workflows, authentication, and user permissions. I'm looking for a software development internship where I can contribute to a real product and learn how a team takes it from requirements to delivery.
 
+**IT Support Assistant · CAMT, Chiang Mai University · June 2025–Present**
+
+I support staff and students by troubleshooting hardware and software issues, maintaining IT equipment, and helping develop web applications under the guidance of the IT team.
+
 ## Featured case study: Asset Manager
 
 **Team project · Equipment checkout and return**
